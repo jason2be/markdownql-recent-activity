@@ -1,0 +1,28 @@
+{
+  "baseContentDigest" : "207458f57f236a7e4ab0e2907e9ab4abe42ea413f422830e63b0c33a8060bafa",
+  "candidateContentDigest" : "7150c557a63c70831b4165120c2910aabec065234688054a85ea0800d7d7f9a4",
+  "capabilityChanges" : [
+
+  ],
+  "changeLevel" : "patch",
+  "changedPaths" : [
+    "CHANGELOG.md",
+    "Evolution/change.json",
+    "Evolution/replay.json",
+    "manifest.json"
+  ],
+  "extensionID" : "com.markdownql.recent-activity",
+  "fromVersion" : "1.0.0",
+  "grantChanges" : [
+
+  ],
+  "provenance" : {
+    "actor" : "ai",
+    "generator" : "markdownql-extension-evolution/1",
+    "sourceRevision" : "5f782ccdb58c70afd7e9d71c191e530a0e8e401e"
+  },
+  "replayDigest" : "50f62dc95ac261b539644287422c63be36e2e3ac1e9de106f1ec2eee7c14741b",
+  "schemaVersion" : 1,
+  "summary" : "Add the first host-governed evolution baseline.",
+  "toVersion" : "1.0.1"
+}

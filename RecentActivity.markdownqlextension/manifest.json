@@ -1,0 +1,102 @@
+{
+  "manifest" : {
+    "allowedNetworkOrigins" : [
+
+    ],
+    "apiVersion" : {
+      "major" : 2,
+      "minor" : 0,
+      "preview" : 2
+    },
+    "contributions" : [
+      {
+        "configuration" : {
+          "adapter" : "declarative-content",
+          "order" : "100",
+          "privacy" : "activity-history",
+          "scope" : "application",
+          "slot" : "application.home.section",
+          "systemImage" : "clock.arrow.circlepath",
+          "title" : "Recent"
+        },
+        "id" : "recent.application-home",
+        "kind" : "surface",
+        "requiredGrants" : [
+          "surface.register"
+        ]
+      },
+      {
+        "configuration" : {
+          "adapter" : "declarative-content",
+          "order" : "100",
+          "privacy" : "activity-history",
+          "scope" : "window",
+          "slot" : "window.sidebar.navigation",
+          "systemImage" : "clock.arrow.circlepath",
+          "title" : "Recent"
+        },
+        "id" : "recent.window-sidebar",
+        "kind" : "surface",
+        "requiredGrants" : [
+          "surface.register"
+        ]
+      },
+      {
+        "configuration" : {
+          "adapter" : "declarative-content",
+          "order" : "100",
+          "privacy" : "activity-history",
+          "scope" : "workspace",
+          "slot" : "workspace.home.section",
+          "systemImage" : "clock.arrow.circlepath",
+          "title" : "Recent"
+        },
+        "id" : "recent.workspace-home",
+        "kind" : "surface",
+        "requiredGrants" : [
+          "surface.register"
+        ]
+      },
+      {
+        "configuration" : {
+          "adapter" : "system-menu-snapshot",
+          "order" : "100",
+          "privacy" : "activity-history",
+          "scope" : "application",
+          "slot" : "application.dock.menu",
+          "systemImage" : "clock.arrow.circlepath",
+          "title" : "Recent"
+        },
+        "id" : "recent.dock-menu",
+        "kind" : "surface",
+        "requiredGrants" : [
+          "surface.register"
+        ]
+      }
+    ],
+    "entryPoint" : "Sources/main.js",
+    "hostWarmupRequirements" : [
+
+    ],
+    "id" : "com.markdownql.recent-activity",
+    "license" : "MIT",
+    "minimumAppVersion" : "5.0.0",
+    "name" : "Recent Activity",
+    "publisher" : "MarkdownQL",
+    "requestedGrants" : [
+      "surface.register",
+      "activity.recent.read"
+    ],
+    "runtime" : "javascript",
+    "runtimeActivationPolicy" : "first-visible",
+    "version" : "1.0.1"
+  },
+  "modulePaths" : [
+    "Sources/main.js"
+  ],
+  "resourcePaths" : [
+    "CHANGELOG.md",
+    "Evolution/change.json",
+    "Evolution/replay.json"
+  ]
+}
